@@ -36,7 +36,7 @@ elif st.session_state.page == "app":
     # ✅ Vincristine SMILES (simplified placeholder)
     smiles = st.text_input(
         "Enter SMILES",
-        "CC[C@H]1CN2CCC3=CC(=C(C=C3[C@H]2C[C@H]1OC)OC)OC4=CC=CC=C4"
+        "CC[C@H]1CN2CCC3=CC(=C(C=C3[C@H]2C[C@H]1OC)OC)OC4=CC=CC=C4C5=C(C(=O)NC(=O)[C@@H]6[C@H](O)[C@@H](O)[C@H](O)[C@H](O6)CO)C(=O)C7=C(C5=O)C8=C(C=C7O)C(=O)C9=C(C8=O)C=CC(=C9O)OC"
     )
 
     # -------------------------------
@@ -46,7 +46,7 @@ elif st.session_state.page == "app":
 
         centers = []
 
-        total_centers = 8   # Vincristine has multiple stereocenters (~8–10 approx)
+        total_centers = 9   # Vincristine has multiple stereocenters (~8–10 approx)
 
         for i in range(1, total_centers + 1):
 
