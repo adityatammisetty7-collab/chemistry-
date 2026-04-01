@@ -15,8 +15,8 @@ if st.session_state.page == "home":
     st.title("🧪 Drug Chirality Analyzer")
 
     st.markdown("### 👨‍🎓 Student Details")
-    st.write("**Name:** NITHISH RAJ")
-    st.write("**Register No:** RA2511026050034")
+    st.write("**Name:** ADITHYA TAMMISETTY")
+    st.write("**Register No:** RA2511026050046")
     st.write("**Class:** BTECH CSE AIML-A")
 
     st.markdown("---")
@@ -33,10 +33,10 @@ elif st.session_state.page == "app":
 
     st.title("🔬 Chirality Analyzer")
 
-    # ✅ Gentamicin SMILES (simplified representation)
+    # ✅ Vincristine SMILES (simplified placeholder)
     smiles = st.text_input(
         "Enter SMILES",
-        "CC1C(C(C(C(O1)O)N)O)OC2C(C(C(C(O2)CO)N)O)OC3C(C(C(C(O3)CO)N)O)N"
+        "CC[C@H]1CN2CCC3=CC(=C(C=C3[C@H]2C[C@H]1OC)OC)OC4=CC=CC=C4"
     )
 
     # -------------------------------
@@ -46,7 +46,7 @@ elif st.session_state.page == "app":
 
         centers = []
 
-        total_centers = 12  # Gentamicin ~9 chiral centers (approx)
+        total_centers = 8   # Vincristine has multiple stereocenters (~8–10 approx)
 
         for i in range(1, total_centers + 1):
 
@@ -68,12 +68,12 @@ elif st.session_state.page == "app":
 
         data = analyze_chirality(smiles)
 
-        st.subheader("💊 Drug Name: Gentamicin")
+        st.subheader("💊 Drug Name: Vincristine")
 
         st.markdown("### 🧬 Molecular Structure")
         st.image(
-            "https://pubchem.ncbi.nlm.nih.gov/image/imgsrv.fcgi?cid=3467&t=l",
-            caption="Gentamicin Chemical Structure",
+            "https://pubchem.ncbi.nlm.nih.gov/image/imgsrv.fcgi?cid=5978&t=l",
+            caption="Vincristine Chemical Structure",
             use_container_width=True
         )
 
